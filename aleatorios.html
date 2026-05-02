@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Números Aleatorios</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h1 {
+            font-size: 1.4rem;
+        }
+        input[type="text"] {
+            padding: 6px 10px;
+            font-size: 1rem;
+            width: 80px;
+            margin-right: 10px;
+        }
+        button {
+            padding: 6px 16px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        #lblError {
+            color: red;
+            font-size: 0.9rem;
+            display: block;
+            margin-top: 6px;
+        }
+        #divResultados {
+            margin-top: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th {
+            background-color: #333;
+            color: white;
+            padding: 8px;
+        }
+        td {
+            text-align: center;
+            padding: 6px;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <h1>Generador de Números Aleatorios</h1>
+
+    <label for="txtCantidad">Cantidad (5–20):</label><br><br>
+    <input type="text" id="txtCantidad" placeholder="Ej: 8">
+    <button onclick="generarAleatorios()">Generar</button>
+    <span id="lblError"></span>
+
+    <div id="divResultados"></div>
+
+    <script src="utilitarios.js"></script>
+    <script src="aleatorios.js"></script>
+</body>
+</html>
